@@ -91,8 +91,6 @@ pytest --cov=src
 
 This project is licensed under the MIT License with Commercial Use Restriction. See the [LICENSE](LICENSE) file for details.
 
-**Commercial Use**: Commercial use requires explicit written permission. For licensing inquiries, contact: pieter.kuppens@gmail.com
-
 ## Support
 
 For questions, issues, or contributions:
